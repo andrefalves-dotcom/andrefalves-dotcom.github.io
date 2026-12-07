@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.andrefalves_dotcom.oikos",
+      "sha256_cert_fingerprints": [
+        "21:19:0B:84:99:F9:BC:28:4F:26:E3:7E:48:50:24:36:4B:E4:EE:D1:A6:B2:A7:54:52:6A:5F:FF:A8:97:36:9E"
+      ]
+    }
+  }
+]
